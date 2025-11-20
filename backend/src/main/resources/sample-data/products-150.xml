@@ -11,7 +11,7 @@
   </HEADER>
   <T_NEW_CATALOG>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_001</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_001</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Samsung Galaxy S24 Ultra</DESCRIPTION_SHORT>
         <MANUFACTURER_PID>INT_201</MANUFACTURER_PID>
@@ -19,20 +19,20 @@
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Samsung</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Samsung</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Smartphones</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Smartphones</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>512GB</FVALUE>
+          <NAME>Feature1</NAME>
+          <VALUE>512GB</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>12GB RAM</FVALUE>
+          <NAME>Feature2</NAME>
+          <VALUE>12GB RAM</VALUE>
         </FEATURE>
       </PRODUCT_FEATURES>
     </PRODUCT>
@@ -64,31 +64,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_003</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_003</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Google Pixel 8 Pro</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>AI-powered smartphone</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_203</MANUFACTURER_PID>
+        <MFG_PID>INT_203</MFG_PID>
         <MANUFACTURER_NAME>Google</MANUFACTURER_NAME>
+        <PRICE currency="USD">899.00</PRICE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Google</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Smartphones</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>128GB</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>12GB RAM</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>Google</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Smartphones</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Feature1</FEATURE_NAME>
+        <FEATURE_VALUE>128GB</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Feature2</FEATURE_NAME>
+        <FEATURE_VALUE>12GB RAM</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_004</SUPPLIER_PID>
@@ -120,8 +119,6 @@
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_005</SUPPLIER_PID>
       <PRODUCT_DETAILS>
-        <DESCRIPTION_SHORT>Xiaomi 14 Pro</DESCRIPTION_SHORT>
-        <DESCRIPTION_LONG>Premium with Leica camera</DESCRIPTION_LONG>
         <MANUFACTURER_PID>INT_205</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Xiaomi</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
@@ -172,29 +169,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_007</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_007</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Galaxy Tab S9 Ultra</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Premium Android tablet</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_207</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Samsung</MANUFACTURER_NAME>
+        <MANUF_ID>INT_207</MANUF_ID>
+        <MANUFACTURER_NAME>Samsung Electronics</MANUFACTURER_NAME>
+        <STOCK_STATUS>in_stock</STOCK_STATUS>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Samsung</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Samsung</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Tablets</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Tablets</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>512GB</FVALUE>
+          <NAME>Feature1</NAME>
+          <VALUE>512GB</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>S Pen</FVALUE>
+          <NAME>Feature2</NAME>
+          <VALUE>S Pen</VALUE>
         </FEATURE>
       </PRODUCT_FEATURES>
     </PRODUCT>
@@ -226,15 +224,16 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_009</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_009</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>MacBook Pro 16 M3</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Professional laptop</DESCRIPTION_LONG>
         <GTIN>0234567890009</GTIN>
-        <MANUFACTURER_PID>INT_209</MANUFACTURER_PID>
+        <MFG_PID>INT_209</MFG_PID>
         <MANUFACTURER_NAME>Apple</MANUFACTURER_NAME>
+        <WEIGHT unit="kg">2.1</WEIGHT>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
           <FNAME>Brand</FNAME>
           <FVALUE>Apple</FVALUE>
@@ -244,14 +243,14 @@
           <FVALUE>Laptops</FVALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
+          <FNAME>Storage</FNAME>
           <FVALUE>1TB</FVALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
+          <FNAME>Memory</FNAME>
           <FVALUE>36GB RAM</FVALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_010</SUPPLIER_PID>
@@ -285,7 +284,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>HP Spectre x360</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Convertible laptop</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_211</MANUFACTURER_PID>
         <MANUFACTURER_NAME>HP</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -335,31 +333,29 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_013</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_013</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>ASUS ROG Zephyrus</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Gaming laptop</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_213</MANUFACTURER_PID>
+        <MANUF_ID>INT_213</MANUF_ID>
         <MANUFACTURER_NAME>ASUS</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>ASUS</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Gaming Laptops</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>RTX 4060</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>165Hz</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>ASUS</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Gaming Laptops</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>GPU</FEATURE_NAME>
+        <FEATURE_VALUE>RTX 4060</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Display</FEATURE_NAME>
+        <FEATURE_VALUE>165Hz</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_014</SUPPLIER_PID>
@@ -389,31 +385,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_015</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_015</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Sony WH-1000XM5</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Noise-cancelling headphones</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_215</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Sony</MANUFACTURER_NAME>
+        <MFG_PID>INT_215</MFG_PID>
+        <MANUFACTURER_NAME>Sony Corporation</MANUFACTURER_NAME>
+        <COLOR>Black</COLOR>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Sony</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Sony</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Audio</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Audio</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>ANC</FVALUE>
+          <NAME>ANC</NAME>
+          <VALUE>true</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>30 hours</FVALUE>
+          <NAME>Battery</NAME>
+          <VALUE>30 hours</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_016</SUPPLIER_PID>
@@ -447,13 +444,17 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>AirPods Pro 2</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>ANC earbuds</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_217</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Apple</MANUFACTURER_NAME>
+        <LEGACY_ID>OLDPROD_017</LEGACY_ID>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
         <FEATURE>
           <FNAME>Brand</FNAME>
           <FVALUE>Apple</FVALUE>
+        </FEATURE>
+        <FEATURE>
+          <FNAME>Brand</FNAME>
+          <FVALUE>Apple Inc.</FVALUE>
         </FEATURE>
         <FEATURE>
           <FNAME>Category</FNAME>
@@ -524,31 +525,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_020</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_020</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>LG C3 OLED 65</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>4K OLED TV</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_220</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>LG</MANUFACTURER_NAME>
+        <MANUF_ID>INT_220</MANUF_ID>
+        <MANUFACTURER_NAME>LG Electronics</MANUFACTURER_NAME>
+        <SCREEN_SIZE unit="inches">65</SCREEN_SIZE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>LG</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>TVs</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>65 inch</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>OLED</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>LG</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>TVs</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Size</FEATURE_NAME>
+        <FEATURE_VALUE>65 inch</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Technology</FEATURE_NAME>
+        <FEATURE_VALUE>OLED</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_021</SUPPLIER_PID>
@@ -578,31 +578,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_022</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_022</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Sony A95K</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>QD-OLED TV</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_222</MANUFACTURER_PID>
+        <MFG_PID>INT_222</MFG_PID>
         <MANUFACTURER_NAME>Sony</MANUFACTURER_NAME>
+        <AVAILABLE>yes</AVAILABLE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Sony</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Sony</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>TVs</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>TVs</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>55 inch</FVALUE>
+          <NAME>ScreenSize</NAME>
+          <VALUE>55</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>QD-OLED</FVALUE>
+          <NAME>PanelType</NAME>
+          <VALUE>QD-OLED</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_023</SUPPLIER_PID>
@@ -663,7 +664,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Gaming PC RTX 4090</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Custom gaming PC</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_225</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Custom</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -713,31 +713,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_027</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_027</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Mac Studio</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Workstation</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_227</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Apple</MANUFACTURER_NAME>
+        <MANUF_ID>INT_227</MANUF_ID>
+        <MANUFACTURER_NAME>Apple Inc.</MANUFACTURER_NAME>
+        <RELEASE_DATE>2024-03-15</RELEASE_DATE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Apple</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Workstation</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>M2 Ultra</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>128GB RAM</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>Apple</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Workstation</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Processor</FEATURE_NAME>
+        <FEATURE_VALUE>M2 Ultra</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>RAM</FEATURE_NAME>
+        <FEATURE_VALUE>128GB</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_028</SUPPLIER_PID>
@@ -794,31 +793,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_030</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_030</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Nikon Z9</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Pro camera</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_230</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Nikon</MANUFACTURER_NAME>
+        <MFG_PID>INT_230</MFG_PID>
+        <MANUFACTURER_NAME>Nikon Corporation</MANUFACTURER_NAME>
+        <SENSOR_TYPE>Full Frame</SENSOR_TYPE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Nikon</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Nikon</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Cameras</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Cameras</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>45.7MP</FVALUE>
+          <NAME>Resolution</NAME>
+          <VALUE>45.7</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>8K60</FVALUE>
+          <NAME>Video</NAME>
+          <VALUE>8K60</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_031</SUPPLIER_PID>
@@ -852,7 +852,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Fujifilm X-T5</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>APS-C camera</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_232</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Fujifilm</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -902,31 +901,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_034</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_034</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>DJI Mini 4 Pro</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Compact drone</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_234</MANUFACTURER_PID>
+        <MANUF_ID>INT_234</MANUF_ID>
         <MANUFACTURER_NAME>DJI</MANUFACTURER_NAME>
+        <WEIGHT unit="g">249</WEIGHT>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>DJI</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Drones</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>4K60</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>34 min</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>DJI</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Drones</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>VideoQuality</FEATURE_NAME>
+        <FEATURE_VALUE>4K60</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>FlightTime</FEATURE_NAME>
+        <FEATURE_VALUE>34</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_035</SUPPLIER_PID>
@@ -956,31 +954,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_036</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_036</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Parrot Anafi</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Foldable drone</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_236</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Parrot</MANUFACTURER_NAME>
+        <MFG_PID>INT_236</MFG_PID>
+        <MANUFACTURER_NAME>Parrot SA</MANUFACTURER_NAME>
+        <DISCONTINUED>0</DISCONTINUED>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Parrot</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Parrot</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Drones</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Drones</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>4K HDR</FVALUE>
+          <NAME>Camera</NAME>
+          <VALUE>4K HDR</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>25 min</FVALUE>
+          <NAME>BatteryLife</NAME>
+          <VALUE>25 min</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_037</SUPPLIER_PID>
@@ -1091,31 +1090,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_041</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_041</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>ROG Ally</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Windows handheld</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_241</MANUFACTURER_PID>
+        <MANUF_ID>INT_241</MANUF_ID>
         <MANUFACTURER_NAME>ASUS</MANUFACTURER_NAME>
+        <OS>Windows 11</OS>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>ASUS</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Gaming</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>Ryzen Z1</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>512GB</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>ASUS</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Gaming</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>CPU</FEATURE_NAME>
+        <FEATURE_VALUE>Ryzen Z1</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Storage</FEATURE_NAME>
+        <FEATURE_VALUE>512GB</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_042</SUPPLIER_PID>
@@ -1145,31 +1143,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_043</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_043</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>PSVR2</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>PS5 VR</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_243</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Sony</MANUFACTURER_NAME>
+        <MFG_PID>INT_243</MFG_PID>
+        <MANUFACTURER_NAME>Sony Interactive Entertainment</MANUFACTURER_NAME>
+        <REQUIRES>PS5</REQUIRES>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Sony</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Sony</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>VR</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>VR</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>4K HDR</FVALUE>
+          <NAME>Display</NAME>
+          <VALUE>4K HDR</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Eye Tracking</FVALUE>
+          <NAME>Technology</NAME>
+          <VALUE>Eye Tracking</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_044</SUPPLIER_PID>
@@ -1203,7 +1202,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Sonos Arc</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Soundbar</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_245</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Sonos</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -1253,31 +1251,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_047</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_047</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>JBL Bar 1000</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Soundbar</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_247</MANUFACTURER_PID>
+        <MANUF_ID>INT_247</MANUF_ID>
         <MANUFACTURER_NAME>JBL</MANUFACTURER_NAME>
+        <CONNECTIVITY>WiFi,Bluetooth</CONNECTIVITY>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>JBL</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Audio</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>Atmos</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Wireless</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>JBL</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Audio</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>AudioFormat</FEATURE_NAME>
+        <FEATURE_VALUE>Atmos</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Connection</FEATURE_NAME>
+        <FEATURE_VALUE>Wireless</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_048</SUPPLIER_PID>
@@ -1334,31 +1331,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_050</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_050</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Corsair Vengeance</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>DDR5 RAM</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_250</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Corsair</MANUFACTURER_NAME>
+        <MFG_PID>INT_250</MFG_PID>
+        <MANUFACTURER_NAME>Corsair Gaming</MANUFACTURER_NAME>
+        <MEMORY_TYPE>DDR5</MEMORY_TYPE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Corsair</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Corsair</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>PC Parts</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>PC Parts</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>32GB</FVALUE>
+          <NAME>Capacity</NAME>
+          <VALUE>32</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>6000MHz</FVALUE>
+          <NAME>Speed</NAME>
+          <VALUE>6000</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_051</SUPPLIER_PID>
@@ -1388,31 +1386,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_052</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_052</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>RTX 4080</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Graphics card</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_252</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>NVIDIA</MANUFACTURER_NAME>
+        <MANUF_ID>INT_252</MANUF_ID>
+        <MANUFACTURER_NAME>NVIDIA Corporation</MANUFACTURER_NAME>
+        <TDP unit="W">320</TDP>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>NVIDIA</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>PC Parts</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>16GB</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>4K Gaming</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>NVIDIA</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>PC Parts</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>VRAM</FEATURE_NAME>
+        <FEATURE_VALUE>16GB</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Performance</FEATURE_NAME>
+        <FEATURE_VALUE>4K Gaming</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_053</SUPPLIER_PID>
@@ -1442,31 +1439,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_054</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_054</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Core i9-14900K</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>CPU</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_254</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Intel</MANUFACTURER_NAME>
+        <MFG_PID>INT_254</MFG_PID>
+        <MANUFACTURER_NAME>Intel Corp</MANUFACTURER_NAME>
+        <SOCKET>LGA1700</SOCKET>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Intel</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Intel</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>PC Parts</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>PC Parts</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>24 Cores</FVALUE>
+          <NAME>Cores</NAME>
+          <VALUE>24</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>6.0GHz</FVALUE>
+          <NAME>MaxClock</NAME>
+          <VALUE>6.0</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_055</SUPPLIER_PID>
@@ -1500,7 +1498,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Samsung 990 PRO</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>NVMe SSD</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_256</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Samsung</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -1550,31 +1547,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_058</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_058</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>FireCuda 530</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>NVMe SSD</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_258</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Seagate</MANUFACTURER_NAME>
+        <MANUF_ID>INT_258</MANUF_ID>
+        <MANUFACTURER_NAME>Seagate Technology</MANUFACTURER_NAME>
+        <INTERFACE>PCIe 4.0</INTERFACE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Seagate</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Storage</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>4TB</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>7300MB/s</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>Seagate</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Storage</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Capacity</FEATURE_NAME>
+        <FEATURE_VALUE>4TB</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>ReadSpeed</FEATURE_NAME>
+        <FEATURE_VALUE>7300</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_059</SUPPLIER_PID>
@@ -1604,31 +1600,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_060</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_060</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>ROG Swift OLED</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Gaming monitor</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_260</MANUFACTURER_PID>
+        <MFG_PID>INT_260</MFG_PID>
         <MANUFACTURER_NAME>ASUS</MANUFACTURER_NAME>
+        <PANEL_TYPE>OLED</PANEL_TYPE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>ASUS</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>ASUS</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Monitors</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Monitors</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>27 inch</FVALUE>
+          <NAME>Size</NAME>
+          <VALUE>27</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>240Hz</FVALUE>
+          <NAME>RefreshRate</NAME>
+          <VALUE>240</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_061</SUPPLIER_PID>
@@ -1739,31 +1736,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_065</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_065</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>MX Master 3S</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Wireless mouse</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_265</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Logitech</MANUFACTURER_NAME>
+        <MANUF_ID>INT_265</MANUF_ID>
+        <MANUFACTURER_NAME>Logitech International</MANUFACTURER_NAME>
+        <BATTERY_LIFE>70 days</BATTERY_LIFE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Logitech</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Accessories</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>8K DPI</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Quiet</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>Logitech</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Accessories</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>DPI</FEATURE_NAME>
+        <FEATURE_VALUE>8000</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Type</FEATURE_NAME>
+        <FEATURE_VALUE>Quiet</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_066</SUPPLIER_PID>
@@ -1878,7 +1874,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>MX Keys S</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Keyboard</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_270</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Logitech</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -2009,31 +2004,30 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_075</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_075</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>IKEA Markus</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Office chair</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_275</MANUFACTURER_PID>
+        <MANUF_ID>INT_275</MANUF_ID>
         <MANUFACTURER_NAME>IKEA</MANUFACTURER_NAME>
+        <MATERIAL>Fabric</MATERIAL>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
-        <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>IKEA</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Furniture</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>High-back</FVALUE>
-        </FEATURE>
-        <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Adjustable</FVALUE>
-        </FEATURE>
-      </PRODUCT_FEATURES>
+      <FEATURE>
+        <FEATURE_NAME>Brand</FEATURE_NAME>
+        <FEATURE_VALUE>IKEA</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Category</FEATURE_NAME>
+        <FEATURE_VALUE>Furniture</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Type</FEATURE_NAME>
+        <FEATURE_VALUE>High-back</FEATURE_VALUE>
+      </FEATURE>
+      <FEATURE>
+        <FEATURE_NAME>Features</FEATURE_NAME>
+        <FEATURE_VALUE>Adjustable</FEATURE_VALUE>
+      </FEATURE>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_076</SUPPLIER_PID>
@@ -2144,31 +2138,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_080</SUPPLIER_PID>
+      <PRODUCT_ID>PROD_080</PRODUCT_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Jarvis Bamboo</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Standing desk</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_280</MANUFACTURER_PID>
+        <MFG_PID>INT_280</MFG_PID>
         <MANUFACTURER_NAME>Fully</MANUFACTURER_NAME>
+        <HEIGHT_RANGE>25-51 inches</HEIGHT_RANGE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Fully</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Fully</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Furniture</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Furniture</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>Bamboo</FVALUE>
+          <NAME>Material</NAME>
+          <VALUE>Bamboo</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Programmable</FVALUE>
+          <NAME>Control</NAME>
+          <VALUE>Programmable</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_081</SUPPLIER_PID>
@@ -2418,7 +2413,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Cuisinart FP</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Food processor</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_290</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Cuisinart</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -2684,31 +2678,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_100</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_100</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Galaxy Watch 6</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Smartwatch</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_300</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Samsung</MANUFACTURER_NAME>
+        <MANUF_ID>INT_300</MANUF_ID>
+        <MANUFACTURER_NAME>Samsung Electronics</MANUFACTURER_NAME>
+        <CASE_SIZE>44mm</CASE_SIZE>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Samsung</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Samsung</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Wearables</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Wearables</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>44mm</FVALUE>
+          <NAME>Size</NAME>
+          <VALUE>44</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Sapphire</FVALUE>
+          <NAME>Crystal</NAME>
+          <VALUE>Sapphire</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_101</SUPPLIER_PID>
@@ -2954,31 +2949,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_110</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_110</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Arlo Pro 5S</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Security cam</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_310</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>Arlo</MANUFACTURER_NAME>
+        <MANUF_ID>INT_310</MANUF_ID>
+        <MANUFACTURER_NAME>Arlo Technologies</MANUFACTURER_NAME>
+        <RESOLUTION>2K</RESOLUTION>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>Arlo</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>Arlo</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Smart Home</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Smart Home</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>2K</FVALUE>
+          <NAME>VideoQuality</NAME>
+          <VALUE>2K</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>Spotlight</FVALUE>
+          <NAME>Light</NAME>
+          <VALUE>Spotlight</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_111</SUPPLIER_PID>
@@ -3228,7 +3224,6 @@
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>Apple TV 4K</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Media player</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_320</MANUFACTURER_PID>
         <MANUFACTURER_NAME>Apple</MANUFACTURER_NAME>
       </PRODUCT_DETAILS>
       <PRODUCT_FEATURES>
@@ -3494,31 +3489,32 @@
       </PRODUCT_FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
-      <SUPPLIER_PID>PROD_130</SUPPLIER_PID>
+      <SUPPLIER_ID>PROD_130</SUPPLIER_ID>
       <PRODUCT_DETAILS>
         <DESCRIPTION_SHORT>YETI Rambler</DESCRIPTION_SHORT>
         <DESCRIPTION_LONG>Tumbler</DESCRIPTION_LONG>
-        <MANUFACTURER_PID>INT_330</MANUFACTURER_PID>
-        <MANUFACTURER_NAME>YETI</MANUFACTURER_NAME>
+        <MANUF_ID>INT_330</MANUF_ID>
+        <MANUFACTURER_NAME>YETI Coolers</MANUFACTURER_NAME>
+        <CAPACITY unit="oz">30</CAPACITY>
       </PRODUCT_DETAILS>
-      <PRODUCT_FEATURES>
+      <FEATURES>
         <FEATURE>
-          <FNAME>Brand</FNAME>
-          <FVALUE>YETI</FVALUE>
+          <NAME>Brand</NAME>
+          <VALUE>YETI</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Category</FNAME>
-          <FVALUE>Accessories</FVALUE>
+          <NAME>Category</NAME>
+          <VALUE>Accessories</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature1</FNAME>
-          <FVALUE>30 oz</FVALUE>
+          <NAME>Size</NAME>
+          <VALUE>30 oz</VALUE>
         </FEATURE>
         <FEATURE>
-          <FNAME>Feature2</FNAME>
-          <FVALUE>MagSlider</FVALUE>
+          <NAME>Lid</NAME>
+          <VALUE>MagSlider</VALUE>
         </FEATURE>
-      </PRODUCT_FEATURES>
+      </FEATURES>
     </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_131</SUPPLIER_PID>
@@ -4032,6 +4028,7 @@
           <FVALUE>Autofocus</FVALUE>
         </FEATURE>
       </PRODUCT_FEATURES>
+    </PRODUCT>
     <PRODUCT mode="new">
       <SUPPLIER_PID>PROD_150</SUPPLIER_PID>
       <PRODUCT_DETAILS>
