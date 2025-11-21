@@ -83,7 +83,7 @@ Frontend will be available at `http://localhost:4200`
 ### Technology Stack
 - **Database**: Neo4j 5.15 (Graph Database)
 - **Backend**: Spring Boot 3.2.0 with Spring Data Neo4j
-- **Frontend**: Angular 17 (Standalone Components)
+- **Frontend**: Angular 21 (Standalone Components)
 - **UI Framework**: Angular Material
 
 ### Domain Model
